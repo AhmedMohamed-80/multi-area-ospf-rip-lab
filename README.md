@@ -78,10 +78,3 @@ Expected results:
 - GNS3
 - Cisco IOS routers
 
-## Configs
-
-Router configs are in the [`configs/`](configs/) folder (`R1.txt` ... `R10.txt`).
-
-## Author
-
-Your Name - DevOps / Network Engineer
